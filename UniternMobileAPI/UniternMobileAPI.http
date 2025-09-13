@@ -1,0 +1,6 @@
+@UniternMobileAPI_HostAddress = http://localhost:5010
+
+GET {{UniternMobileAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
